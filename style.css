@@ -13,27 +13,30 @@ body{
     display: flex;
     justify-content: space-between;
     align-items: center;
-
 }
+
 #logo{
     font-size: 30px;
     font-weight: bold;
 }
+
 #menu ul{
-    display: flex;
-    justify-content: space-between;
+    display: flex
+    justify-content: center;
     align-items: center;
     gap: 20px;
     list-style: none;
     margin: 0;
     padding: 0;
 }
+
 #menu ul li a{
     text-decoration: none;
     color: rgb(218, 182, 54);
     font-size: 18px;
     font-weight: bold;
 }
+
 #menu ul li a:hover{
     color: rgb(231, 29, 29);
 }
@@ -71,16 +74,24 @@ body{
     margin-bottom: 40px;
     margin-top: 20px;
 }
+#services .container{
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
 
+   
 
 #contact{
     padding: 70px;
     text-align: center;
-    color: #1f2021;
-    background-color: #98b8ec;
+    color: #161718;
+    background-color: #aaadb2;
 }
 #contact h2{
     font-size: 50px;
     margin-bottom: 40px;
     margin-top: 20px;
-}
+}     
