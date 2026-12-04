@@ -13,6 +13,7 @@ body{
     display: flex;
     justify-content: space-between;
     align-items: center;
+
 }
 #logo{
     font-size: 30px;
@@ -44,12 +45,42 @@ body{
 } 
 #about container{
     max-width: 1200px;
+    max-height: 800px;
     margin: 0 auto;
     background-image: url('https://www.google.com/imgres?q=zdjecie%20biurka%20z%20rzeczami&imgurl=https%3A%2F%2Fcdn.galleries.smcloud.net%2Ft%2Fgalleries%2Fgf-jJ3c-6qfy-SpWZ_gadzety-na-biurko-jak-miec-porzadek-na-biurku-664x442.jpg&imgrefurl=https%3A%2F%2Fwww.urzadzamy.pl%2Fporady%2Fsprzatanie%2Fjak-utrzymac-porzadek-na-biurku-przydatne-gadzety-aa-RMLd-eCJc-yZHR.html&docid=8XwPg13cfu7czM&tbnid=FWiY3K-VZpBFsM&vet=12ahUKEwjCk9K12LmYAxUrFxAIHZjxIdUQnPAOegQINBAA..i&w=664&h=442&hcb=2&ved=2ahUKEwjCk9K12LmYAxUrFxAIHZjxIdUQnPAOegQINBAA');
 }
 
 #about h1{
-    font-size: 36px;
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+#about h2{
+    font-size: 30px;
     margin-bottom: 20px;
 }
 
+
+#services{
+    padding: 70px;
+    text-align: center;
+    color: #0b0a0a;
+    background-color: #f1d372;
+}
+#services h2{
+    font-size: 50px;
+    margin-bottom: 40px;
+    margin-top: 20px;
+}
+
+
+#contact{
+    padding: 70px;
+    text-align: center;
+    color: #1f2021;
+    background-color: #98b8ec;
+}
+#contact h2{
+    font-size: 50px;
+    margin-bottom: 40px;
+    margin-top: 20px;
+}
