@@ -1,0 +1,55 @@
+*{margin: 0; padding: 0; box-sizing: border-box;
+}
+body{
+    font-family: 'Poppins', sans-serif;
+    background: #f5f6fa;
+}
+#menu{
+    background-color: #2f3640;
+    color: rgb(229, 193, 74);
+    padding: 10px;
+}
+#menu nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#logo{
+    font-size: 30px;
+    font-weight: bold;
+}
+#menu ul{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+#menu ul li a{
+    text-decoration: none;
+    color: rgb(218, 182, 54);
+    font-size: 18px;
+    font-weight: bold;
+}
+#menu ul li a:hover{
+    color: rgb(231, 29, 29);
+}
+
+#about{
+    padding: 70px;
+    text-align: center;
+    color: #0b0a0a;
+} 
+#about container{
+    max-width: 1200px;
+    margin: 0 auto;
+    background-image: url('https://www.google.com/imgres?q=zdjecie%20biurka%20z%20rzeczami&imgurl=https%3A%2F%2Fcdn.galleries.smcloud.net%2Ft%2Fgalleries%2Fgf-jJ3c-6qfy-SpWZ_gadzety-na-biurko-jak-miec-porzadek-na-biurku-664x442.jpg&imgrefurl=https%3A%2F%2Fwww.urzadzamy.pl%2Fporady%2Fsprzatanie%2Fjak-utrzymac-porzadek-na-biurku-przydatne-gadzety-aa-RMLd-eCJc-yZHR.html&docid=8XwPg13cfu7czM&tbnid=FWiY3K-VZpBFsM&vet=12ahUKEwjCk9K12LmYAxUrFxAIHZjxIdUQnPAOegQINBAA..i&w=664&h=442&hcb=2&ved=2ahUKEwjCk9K12LmYAxUrFxAIHZjxIdUQnPAOegQINBAA');
+}
+
+#about h1{
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
